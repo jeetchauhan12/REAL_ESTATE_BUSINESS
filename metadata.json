@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Real Estate Owner Portfolio",
+  "description": "A premium, luxury, modern showcase of high-end residential, commercial, and investment properties with lead generation and dynamic search tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
